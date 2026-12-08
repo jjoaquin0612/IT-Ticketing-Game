@@ -27,7 +27,7 @@ cat("Priority strategy score:", auto$score, "| breaches:", auto$breaches, "\n")
 #simulation: which strategy does best over many random queues?
 res <- compare_strategies(n_games = 500, n_tickets = 8, seed = 356)
 print(aggregate(cbind(score, breaches) ~ strategy, data = res, FUN = mean))
-plot_strategies(res)
+
 
 # To play yourself in an interactive R session:
 #   play_triage()
